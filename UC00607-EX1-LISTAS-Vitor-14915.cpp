@@ -14,6 +14,13 @@ int listaSoma(int num1, int num2) {
                 listaNum.push_back(i);
                 //cout << listaNum.back() << "\n";
         }
+
+        for (int n : listaNum) {
+            if (contagem % 2 == 0) {
+                soma = soma + n;
+            }
+            contagem++;
+        }
     }
 
     else if (num1 > num2) {
@@ -21,14 +28,14 @@ int listaSoma(int num1, int num2) {
                 listaNum.push_back(i);
                 //cout << listaNum.back() << "\n";
         }
-    }
 
-    for (int n : listaNum) {
+        for (int n : listaNum) {
             if (contagem % 2 == 0) {
                 soma = soma + n;
             }
             contagem++;
         }
+    }
 
     return soma;
 }
